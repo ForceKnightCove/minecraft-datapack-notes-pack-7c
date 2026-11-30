@@ -49,5 +49,5 @@ A useful issue has: Minecraft version, the heading you read, the line that is wr
 - [faq.md](faq.md) — short answers
 - [CHANGELOG.md](CHANGELOG.md) — history
 
-Related searches: Minecraft installation guide, Minecraft setup, Minecraft config presets, Minecraft user manual, Datapack Notes features, Minecraft documentation, Minecraft checklist, Minecraft for Windows 10 and Windows 11.
+
 
