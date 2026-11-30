@@ -1,4 +1,4 @@
-Minecraft Datapack Notes Pack 7C — Community Edition Licence
+Minecraft Datapack Notes Pack 7C Open Use & Distribution Terms
 
 Copyright (c) 2026 ForceKnightCove. All rights reserved.
 
@@ -422,7 +422,7 @@ Clone once. The whole Minecraft user manual works with no network after that.
 
 ## Tags used for this feature list
 
-`minecraft`, `shaders`, `datapacks`, `resource-packs`, `optifine`, `seeds`, `texture-packs`, `minecraft-server`, `minecraft-java`, `biomes`, `iris`
+`minecraft`, `shaders`, `datapacks`, `resource-packs`, `optifine`, `seeds`, `texture-packs`, `minecraft-server`, `biomes`, `iris`
 
 ## Full procedure reference
 
@@ -622,5 +622,5 @@ Delete the folder. The Minecraft setup never registered a service or wrote into 
 
 ## 🏷️ Topics
 
-minecraft, shaders, datapacks, resource-packs, optifine, seeds, texture-packs, minecraft-server, minecraft-java, biomes, iris, datapack
+minecraft, shaders, datapacks, resource-packs, optifine, seeds, texture-packs, minecraft-server, biomes, iris, datapack
 
