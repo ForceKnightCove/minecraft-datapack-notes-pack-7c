@@ -50,5 +50,5 @@ Open a GitHub issue. Include the file (`INSTALL.md`, `FEATURES.md`, `guide.md` o
 
 Delete the folder. The Minecraft setup never registered a service or wrote into the game directory.
 
-Related searches: Minecraft installation guide, Minecraft setup, Minecraft config presets, Minecraft user manual, Datapack Notes features, Minecraft documentation, Minecraft checklist, Minecraft for Windows 10 and Windows 11.
+
 
