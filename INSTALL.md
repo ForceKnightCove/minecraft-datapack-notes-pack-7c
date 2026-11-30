@@ -4,7 +4,7 @@
 
 This is the full Minecraft installation guide for **Minecraft Datapack Notes Pack 7C**. It is an unofficial community manual: presets, checklists and documentation. It does not modify Minecraft binaries, does not ship game files, and does not connect to official Minecraft servers. Minecraft and related names belong to Mojang.
 
-Related searches: Minecraft installation guide, Minecraft setup, Minecraft config presets, Minecraft user manual, Datapack Notes features, Minecraft documentation, Minecraft checklist, Minecraft for Windows 10 and Windows 11.
+
 
 Project page: [riftbornesoftware.com/](https://riftbornesoftware.com/)
 
@@ -317,5 +317,5 @@ After you play, one line: what you changed, whether the Minecraft checklist stil
 - **Minecraft documentation** — All of the markdown in this repository. Not the official Minecraft manual.
 
 
-Related searches: Minecraft installation guide, Minecraft setup, Minecraft config presets, Minecraft user manual, Datapack Notes features, Minecraft documentation, Minecraft checklist, Minecraft for Windows 10 and Windows 11.
+
 
