@@ -1,0 +1,16 @@
+# Build artifacts
+*.tmp
+*.log
+*.bak
+*.cache/
+bin/Debug/
+obj/
+
+# OS junk
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Editor folders
+.vscode/
+.idea/
