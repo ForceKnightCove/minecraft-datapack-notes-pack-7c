@@ -422,7 +422,7 @@ Clone once. The whole Minecraft user manual works with no network after that.
 
 ## Tags used for this feature list
 
-`installation-guide`, `user-manual`, `documentation`, `presets`, `config`, `checklist`, `handbook`, `community`, `shaders`, `datapacks`, `resource-pack`
+`minecraft`, `shaders`, `datapacks`, `resource-packs`, `optifine`, `seeds`, `texture-packs`, `minecraft-server`, `minecraft-java`, `biomes`, `iris`
 
 ## Full procedure reference
 
@@ -610,7 +610,7 @@ Headings use the words people search: Minecraft installation guide, Datapack Not
 
 ### What tags does the repository use?
 
-GitHub topics cover documentation, installation-guide, user-manual, presets, config, checklist, plus the Minecraft community tags. The same words appear in the manuals so search can match them.
+The topics are the Minecraft themes: shaders, datapacks, resource-packs, optifine, seeds, texture-packs. They name the part of the game this folder is about.
 
 ### Where do I report a bad step?
 
@@ -622,5 +622,5 @@ Delete the folder. The Minecraft setup never registered a service or wrote into 
 
 ## 🏷️ Topics
 
-windows, gaming, utility, desktop-app, tools, minecraft, datapack, notes, pack, shaders, datapacks, resource-pack
+minecraft, shaders, datapacks, resource-packs, optifine, seeds, texture-packs, minecraft-server, minecraft-java, biomes, iris, datapack
 
