@@ -2,7 +2,7 @@
 
 Every function in **Minecraft Datapack Notes Pack 7C**, written out so a Minecraft player can find it from search and then actually use it. This is the Datapack Notes feature list for the community manual.
 
-Related searches: Minecraft installation guide, Minecraft setup, Minecraft config presets, Minecraft user manual, Datapack Notes features, Minecraft documentation, Minecraft checklist, Minecraft for Windows 10 and Windows 11.
+
 
 ## Feature index
 
@@ -23,8 +23,6 @@ Notes for Iris or OptiFine packs: render distance, shadow quality, and a backup 
 3. Change one value. Write the previous value in a comment.
 4. Check Minecraft. If it feels worse, paste the old line back.
 
-**You will see this in search as:** Minecraft shader presets, Minecraft documentation, datapack notes checklist.
-
 ## 2. Resource pack order
 
 How pack order works and a sample stack (UI pack above a shader-friendly pack).
@@ -35,8 +33,6 @@ How pack order works and a sample stack (UI pack above a shader-friendly pack).
 2. Copy the example that matches your Minecraft session.
 3. Change one value. Write the previous value in a comment.
 4. Check Minecraft. If it feels worse, paste the old line back.
-
-**You will see this in search as:** Minecraft resource pack order, Minecraft documentation, datapack notes checklist.
 
 ## 3. Datapack notes
 
@@ -49,8 +45,6 @@ Where a datapack folder sits in a world save, and how to tell that it loaded.
 3. Change one value. Write the previous value in a comment.
 4. Check Minecraft. If it feels worse, paste the old line back.
 
-**You will see this in search as:** Minecraft datapack notes, Minecraft documentation, datapack notes checklist.
-
 ## 4. Seed list
 
 A table for seeds you liked: biome, version, why you saved it.
@@ -61,8 +55,6 @@ A table for seeds you liked: biome, version, why you saved it.
 2. Copy the example that matches your Minecraft session.
 3. Change one value. Write the previous value in a comment.
 4. Check Minecraft. If it feels worse, paste the old line back.
-
-**You will see this in search as:** Minecraft seed list, Minecraft documentation, datapack notes checklist.
 
 ## 5. Server.properties sheet
 
@@ -75,8 +67,6 @@ Commented view-distance, difficulty and whitelist lines for a small friends serv
 3. Change one value. Write the previous value in a comment.
 4. Check Minecraft. If it feels worse, paste the old line back.
 
-**You will see this in search as:** Minecraft server.properties sheet, Minecraft documentation, datapack notes checklist.
-
 ## 6. Plain-text presets
 
 Every preset opens in Notepad. There is no account, no launcher and no background service. A Minecraft config you can read is a config you can trust.
@@ -87,8 +77,6 @@ Every preset opens in Notepad. There is no account, no launcher and no backgroun
 2. Copy the example that matches your Minecraft session.
 3. Change one value. Write the previous value in a comment.
 4. Check Minecraft. If it feels worse, paste the old line back.
-
-**You will see this in search as:** Minecraft plain-text presets, Minecraft documentation, datapack notes checklist.
 
 ## 7. Commented defaults
 
@@ -101,8 +89,6 @@ Each key has the default, the safe range, and a one-line reason. The Minecraft s
 3. Change one value. Write the previous value in a comment.
 4. Check Minecraft. If it feels worse, paste the old line back.
 
-**You will see this in search as:** Minecraft commented defaults, Minecraft documentation, datapack notes checklist.
-
 ## 8. Patch-day checklist
 
 After a Minecraft update, walk the checklist in `guide.md` before you change a preset. The changelog says what the manual changed, not what the game studio changed.
@@ -113,8 +99,6 @@ After a Minecraft update, walk the checklist in `guide.md` before you change a p
 2. Copy the example that matches your Minecraft session.
 3. Change one value. Write the previous value in a comment.
 4. Check Minecraft. If it feels worse, paste the old line back.
-
-**You will see this in search as:** Minecraft patch-day checklist, Minecraft documentation, datapack notes checklist.
 
 ## 9. Searchable headings
 
@@ -127,8 +111,6 @@ Headings repeat the words people type: Minecraft installation guide, Datapack No
 3. Change one value. Write the previous value in a comment.
 4. Check Minecraft. If it feels worse, paste the old line back.
 
-**You will see this in search as:** Minecraft searchable headings, Minecraft documentation, datapack notes checklist.
-
 ## 10. Issue-ready notes
 
 When something in the Minecraft documentation is wrong, open an issue with the heading name and the game version. That is enough for the next edit.
@@ -140,8 +122,6 @@ When something in the Minecraft documentation is wrong, open an issue with the h
 3. Change one value. Write the previous value in a comment.
 4. Check Minecraft. If it feels worse, paste the old line back.
 
-**You will see this in search as:** Minecraft issue-ready notes, Minecraft documentation, datapack notes checklist.
-
 ## 11. Offline use
 
 Clone once. The whole Minecraft user manual works with no network after that.
@@ -152,8 +132,6 @@ Clone once. The whole Minecraft user manual works with no network after that.
 2. Copy the example that matches your Minecraft session.
 3. Change one value. Write the previous value in a comment.
 4. Check Minecraft. If it feels worse, paste the old line back.
-
-**You will see this in search as:** Minecraft offline use, Minecraft documentation, datapack notes checklist.
 
 ## What these features are not
 
@@ -324,5 +302,5 @@ After you play, one line: what you changed, whether the Minecraft checklist stil
 - **Minecraft documentation** — All of the markdown in this repository. Not the official Minecraft manual.
 
 
-Related searches: Minecraft installation guide, Minecraft setup, Minecraft config presets, Minecraft user manual, Datapack Notes features, Minecraft documentation, Minecraft checklist, Minecraft for Windows 10 and Windows 11.
+
 
