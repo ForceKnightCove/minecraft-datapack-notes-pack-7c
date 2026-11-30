@@ -1,4 +1,4 @@
-Minecraft Datapack Notes Pack 7C Project Licence
+Minecraft Datapack Notes Pack 7C — Community Edition Licence
 
 Copyright (c) 2026 ForceKnightCove. All rights reserved.
 
@@ -26,13 +26,13 @@ The Project is provided "AS IS", without warranty of any kind. The authors are n
 
 References to Minecraft are only there to say what this project is for. All trademarks remain the property of their respective owners.
 
-# Installation manual — Minecraft Datapack Notes Pack 7C
+# 📥 Installation manual — Minecraft Datapack Notes Pack 7C
 
 > Preference Pack for Minecraft — Datapack notes collection. Unofficial community project, presets and docs included.
 
 This is the full Minecraft installation guide for **Minecraft Datapack Notes Pack 7C**. It is an unofficial community manual: presets, checklists and documentation. It does not modify Minecraft binaries, does not ship game files, and does not connect to official Minecraft servers. Minecraft and related names belong to Mojang.
 
-
+🔍 how to install Minecraft · Minecraft setup guide · Minecraft config presets · Minecraft user manual · Minecraft Datapack Notes features · Minecraft for Windows 10 · Minecraft for Windows 11 · Minecraft checklist
 
 Project page: [riftbornesoftware.com/](https://riftbornesoftware.com/)
 
@@ -279,11 +279,11 @@ Name the preset (`default`, `patch-day`, `second-pc`) and the date you last comp
 - **Checklist** — A list you can tick on patch day. It is not a launcher.
 - **Topic / tag** — A GitHub topic such as `installation-guide` or `presets`. Tags and headings use the same words.
 
-# Features — Minecraft Datapack Notes Pack 7C
+# ✨ Features — Minecraft Datapack Notes Pack 7C
 
 Every function in **Minecraft Datapack Notes Pack 7C**, written out so a Minecraft player can find it from search and then actually use it. This is the Datapack Notes feature list for the community manual.
 
-
+🔍 how to install Minecraft · Minecraft setup guide · Minecraft config presets · Minecraft user manual · Minecraft Datapack Notes features · Minecraft for Windows 10 · Minecraft for Windows 11 · Minecraft checklist
 
 ## Feature index
 
@@ -517,7 +517,7 @@ Name the preset (`default`, `patch-day`, `second-pc`) and the date you last comp
 - **Checklist** — A list you can tick on patch day. It is not a launcher.
 - **Topic / tag** — A GitHub topic such as `installation-guide` or `presets`. Tags and headings use the same words.
 
-# Guide — Minecraft Datapack Notes Pack 7C
+# 📘 Guide — Minecraft Datapack Notes Pack 7C
 
 Day-to-day Minecraft handbook. Install first if you have not: [INSTALL.md](INSTALL.md). The function-by-function list is [FEATURES.md](FEATURES.md).
 
@@ -568,7 +568,9 @@ A useful issue has: Minecraft version, the heading you read, the line that is wr
 - [faq.md](faq.md) — short answers
 - [CHANGELOG.md](CHANGELOG.md) — history
 
-# FAQ — Minecraft Datapack Notes Pack 7C
+🔍 how to install Minecraft · Minecraft setup guide · Minecraft config presets · Minecraft user manual · Minecraft Datapack Notes features · Minecraft for Windows 10 · Minecraft for Windows 11 · Minecraft checklist
+
+# ❓ FAQ — Minecraft Datapack Notes Pack 7C
 
 Short answers about the Minecraft documentation, the Minecraft setup, and what Minecraft Datapack Notes Pack 7C does not do.
 
@@ -620,7 +622,9 @@ Open a GitHub issue. Include the file (`INSTALL.md`, `FEATURES.md`, `guide.md` o
 
 Delete the folder. The Minecraft setup never registered a service or wrote into the game directory.
 
-Topics
+🔍 how to install Minecraft · Minecraft setup guide · Minecraft config presets · Minecraft user manual · Minecraft Datapack Notes features · Minecraft for Windows 10 · Minecraft for Windows 11 · Minecraft checklist
+
+## 🏷️ Topics
 
 windows, gaming, utility, desktop-app, tools, minecraft, datapack, notes, pack, shaders, datapacks, resource-pack
 
