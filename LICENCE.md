@@ -32,7 +32,9 @@ References to Minecraft are only there to say what this project is for. All trad
 
 This is the full Minecraft installation guide for **Minecraft Datapack Notes Pack 7C**. It is an unofficial community manual: presets, checklists and documentation. It does not modify Minecraft binaries, does not ship game files, and does not connect to official Minecraft servers. Minecraft and related names belong to Mojang.
 
-🔍 how to install Minecraft · Minecraft setup guide · Minecraft config presets · Minecraft user manual · Minecraft Datapack Notes features · Minecraft for Windows 10 · Minecraft for Windows 11 · Minecraft checklist
+🔍 minecraft shader settings · minecraft datapack guide · minecraft resource pack order · how to install Minecraft · Minecraft setup guide · Minecraft config presets · Minecraft user manual · Minecraft Datapack Notes features
+
+This page answers searches for minecraft shader settings, minecraft datapack guide, minecraft resource pack order.
 
 Project page: [riftbornesoftware.com/](https://riftbornesoftware.com/)
 
@@ -282,8 +284,6 @@ Name the preset (`default`, `patch-day`, `second-pc`) and the date you last comp
 # ✨ Features — Minecraft Datapack Notes Pack 7C
 
 Every function in **Minecraft Datapack Notes Pack 7C**, written out so a Minecraft player can find it from search and then actually use it. This is the Datapack Notes feature list for the community manual.
-
-🔍 how to install Minecraft · Minecraft setup guide · Minecraft config presets · Minecraft user manual · Minecraft Datapack Notes features · Minecraft for Windows 10 · Minecraft for Windows 11 · Minecraft checklist
 
 ## Feature index
 
@@ -568,8 +568,6 @@ A useful issue has: Minecraft version, the heading you read, the line that is wr
 - [faq.md](faq.md) — short answers
 - [CHANGELOG.md](CHANGELOG.md) — history
 
-🔍 how to install Minecraft · Minecraft setup guide · Minecraft config presets · Minecraft user manual · Minecraft Datapack Notes features · Minecraft for Windows 10 · Minecraft for Windows 11 · Minecraft checklist
-
 # ❓ FAQ — Minecraft Datapack Notes Pack 7C
 
 Short answers about the Minecraft documentation, the Minecraft setup, and what Minecraft Datapack Notes Pack 7C does not do.
@@ -621,8 +619,6 @@ Open a GitHub issue. Include the file (`INSTALL.md`, `FEATURES.md`, `guide.md` o
 ### How do I remove it?
 
 Delete the folder. The Minecraft setup never registered a service or wrote into the game directory.
-
-🔍 how to install Minecraft · Minecraft setup guide · Minecraft config presets · Minecraft user manual · Minecraft Datapack Notes features · Minecraft for Windows 10 · Minecraft for Windows 11 · Minecraft checklist
 
 ## 🏷️ Topics
 
